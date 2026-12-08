@@ -122,3 +122,5 @@ Every PR review MUST verify all applicable areas:
 - **Don't Repeat Yourself**: tab resolution MUST use `globalThis.resolveTab` from `tabs-manager.js`. Tool registration MUST use `globalThis.registerTool` from `tool-registry.js`. Never re-implement either.
 - **Inter-module contracts**: tools communicate via `globalThis` only for the two established shared helpers (`resolveTab`, `registerTool`). Any new shared helper must be explicitly exported via `globalThis` in `tabs-manager.js` or `tool-registry.js` and documented.
 - **No duplication across tool files**: if the same logic appears in two tool files, extract it — but only after it is genuinely needed in two places.
+
+@STANDARDS.md

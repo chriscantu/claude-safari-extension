@@ -1,0 +1,16 @@
+# Copied from chriscantu/.github. Do not edit here; the next sync overwrites it.
+name: Standards
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+jobs:
+  standards:
+    uses: chriscantu/.github/.github/workflows/standards-review.yml@main
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: read
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
